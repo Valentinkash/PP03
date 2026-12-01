@@ -1,0 +1,16 @@
+C:\Users\valen\source\repos\EducationJournal\EducationJournal\bin\Debug\net10.0\EducationJournal.exe
+C:\Users\valen\source\repos\EducationJournal\EducationJournal\bin\Debug\net10.0\EducationJournal.deps.json
+C:\Users\valen\source\repos\EducationJournal\EducationJournal\bin\Debug\net10.0\EducationJournal.runtimeconfig.json
+C:\Users\valen\source\repos\EducationJournal\EducationJournal\bin\Debug\net10.0\EducationJournal.runtimeconfig.dev.json
+C:\Users\valen\source\repos\EducationJournal\EducationJournal\bin\Debug\net10.0\EducationJournal.dll
+C:\Users\valen\source\repos\EducationJournal\EducationJournal\bin\Debug\net10.0\EducationJournal.pdb
+C:\Users\valen\source\repos\EducationJournal\EducationJournal\obj\Debug\net10.0\EducationJournal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\valen\source\repos\EducationJournal\EducationJournal\obj\Debug\net10.0\EducationJournal.AssemblyInfoInputs.cache
+C:\Users\valen\source\repos\EducationJournal\EducationJournal\obj\Debug\net10.0\EducationJournal.AssemblyInfo.cs
+C:\Users\valen\source\repos\EducationJournal\EducationJournal\obj\Debug\net10.0\EducationJournal.csproj.CoreCompileInputs.cache
+C:\Users\valen\source\repos\EducationJournal\EducationJournal\obj\Debug\net10.0\EducationJournal.dll
+C:\Users\valen\source\repos\EducationJournal\EducationJournal\obj\Debug\net10.0\refint\EducationJournal.dll
+C:\Users\valen\source\repos\EducationJournal\EducationJournal\obj\Debug\net10.0\EducationJournal.pdb
+C:\Users\valen\source\repos\EducationJournal\EducationJournal\obj\Debug\net10.0\EducationJournal.genruntimeconfig.cache
+C:\Users\valen\source\repos\EducationJournal\EducationJournal\obj\Debug\net10.0\ref\EducationJournal.dll
+C:\Users\valen\source\repos\EducationJournal\EducationJournal\obj\Debug\net10.0\Educatio.8B642328.Up2Date
